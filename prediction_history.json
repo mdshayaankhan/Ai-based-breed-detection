@@ -1,0 +1,492 @@
+[
+  {
+    "timestamp": "2026-03-14T16:09:56.962617Z",
+    "image_filename": "gir cow.webp",
+    "breed": "Gir",
+    "confidence": 35.49,
+    "top_predictions": [
+      {
+        "breed": "Gir",
+        "confidence": 35.49
+      },
+      {
+        "breed": "Sahiwal",
+        "confidence": 33.89
+      },
+      {
+        "breed": "Red_Sindhi",
+        "confidence": 21.47
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T08:51:08.971582Z",
+    "image_filename": "jaff.jpg",
+    "breed": "Jaffrabadi",
+    "confidence": 16.33,
+    "top_predictions": [
+      {
+        "breed": "Jaffrabadi",
+        "confidence": 16.33
+      },
+      {
+        "breed": "Bhadawari",
+        "confidence": 13.77
+      },
+      {
+        "breed": "Nagpuri",
+        "confidence": 11.47
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T09:17:22.782355Z",
+    "image_filename": "gir cow.webp",
+    "breed": "Gir",
+    "confidence": 35.49,
+    "top_predictions": [
+      {
+        "breed": "Gir",
+        "confidence": 35.49
+      },
+      {
+        "breed": "Sahiwal",
+        "confidence": 33.89
+      },
+      {
+        "breed": "Red_Sindhi",
+        "confidence": 21.47
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T09:22:48.536443Z",
+    "image_filename": "WhatsApp Image 2026-03-15 at 2.52.23 PM.jpeg",
+    "breed": "Amritmahal",
+    "confidence": 9.9,
+    "top_predictions": [
+      {
+        "breed": "Amritmahal",
+        "confidence": 9.9
+      },
+      {
+        "breed": "Hallikar",
+        "confidence": 9.72
+      },
+      {
+        "breed": "Kasargod",
+        "confidence": 8.04
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T09:23:26.984838Z",
+    "image_filename": "WhatsApp Image 2026-03-15 at 2.52.23 PM.jpeg",
+    "breed": "Amritmahal",
+    "confidence": 9.9,
+    "top_predictions": [
+      {
+        "breed": "Amritmahal",
+        "confidence": 9.9
+      },
+      {
+        "breed": "Hallikar",
+        "confidence": 9.72
+      },
+      {
+        "breed": "Kasargod",
+        "confidence": 8.04
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T11:27:14.556423Z",
+    "image_filename": "WhatsApp Image 2026-03-15 at 2.52.23 PM.jpeg",
+    "breed": "Amritmahal",
+    "confidence": 9.9,
+    "top_predictions": [
+      {
+        "breed": "Amritmahal",
+        "confidence": 9.9
+      },
+      {
+        "breed": "Hallikar",
+        "confidence": 9.72
+      },
+      {
+        "breed": "Kasargod",
+        "confidence": 8.04
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T11:30:11.771569Z",
+    "image_filename": "WhatsApp Image 2026-03-15 at 2.52.23 PM.jpeg",
+    "breed": "Amritmahal",
+    "confidence": 9.9,
+    "top_predictions": [
+      {
+        "breed": "Amritmahal",
+        "confidence": 9.9
+      },
+      {
+        "breed": "Hallikar",
+        "confidence": 9.72
+      },
+      {
+        "breed": "Kasargod",
+        "confidence": 8.04
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T11:30:37.998472Z",
+    "image_filename": "gir cow.webp",
+    "breed": "Gir",
+    "confidence": 35.49,
+    "top_predictions": [
+      {
+        "breed": "Gir",
+        "confidence": 35.49
+      },
+      {
+        "breed": "Sahiwal",
+        "confidence": 33.89
+      },
+      {
+        "breed": "Red_Sindhi",
+        "confidence": 21.47
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T11:35:40.643900Z",
+    "image_filename": "WhatsApp Image 2026-03-15 at 2.52.23 PM.jpeg",
+    "breed": "Amritmahal",
+    "confidence": 9.9,
+    "top_predictions": [
+      {
+        "breed": "Amritmahal",
+        "confidence": 9.9
+      },
+      {
+        "breed": "Hallikar",
+        "confidence": 9.72
+      },
+      {
+        "breed": "Kasargod",
+        "confidence": 8.04
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T11:45:30.214787Z",
+    "image_filename": "WhatsApp Image 2026-03-15 at 2.52.23 PM.jpeg",
+    "breed": "Unrecognized / Not Cattle",
+    "confidence": 9.9,
+    "top_predictions": []
+  },
+  {
+    "timestamp": "2026-03-15T11:45:41.842288Z",
+    "image_filename": "0c49d591-6c28-4826-a1f6-6134efa88df7.jpg",
+    "breed": "Unrecognized / Not Cattle",
+    "confidence": 26.83,
+    "top_predictions": []
+  },
+  {
+    "timestamp": "2026-03-15T11:45:51.663180Z",
+    "image_filename": "passport images Msk.jpg",
+    "breed": "Unrecognized / Not Cattle",
+    "confidence": 36.85,
+    "top_predictions": []
+  },
+  {
+    "timestamp": "2026-03-15T11:46:03.268896Z",
+    "image_filename": "gir cow.webp",
+    "breed": "Unrecognized / Not Cattle",
+    "confidence": 35.49,
+    "top_predictions": []
+  },
+  {
+    "timestamp": "2026-03-15T11:46:17.504215Z",
+    "image_filename": "jaff.jpg",
+    "breed": "Unrecognized / Not Cattle",
+    "confidence": 16.33,
+    "top_predictions": []
+  },
+  {
+    "timestamp": "2026-03-15T11:47:21.878644Z",
+    "image_filename": "gir cow.webp",
+    "breed": "Unrecognized / Not Cattle",
+    "confidence": 35.49,
+    "top_predictions": []
+  },
+  {
+    "timestamp": "2026-03-15T11:48:47.671261Z",
+    "image_filename": "WhatsApp Image 2026-03-15 at 2.52.23 PM.jpeg",
+    "breed": "Unrecognized / Not Cattle",
+    "confidence": 9.9,
+    "top_predictions": []
+  },
+  {
+    "timestamp": "2026-03-15T11:48:53.217738Z",
+    "image_filename": "gir cow.webp",
+    "breed": "Unrecognized / Not Cattle",
+    "confidence": 35.49,
+    "top_predictions": []
+  },
+  {
+    "timestamp": "2026-03-15T11:50:05.873986Z",
+    "image_filename": "gir cow.webp",
+    "breed": "Gir",
+    "confidence": 35.49,
+    "top_predictions": [
+      {
+        "breed": "Gir",
+        "confidence": 35.49
+      },
+      {
+        "breed": "Sahiwal",
+        "confidence": 33.89
+      },
+      {
+        "breed": "Red_Sindhi",
+        "confidence": 21.47
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T11:50:16.075035Z",
+    "image_filename": "WhatsApp Image 2026-03-15 at 2.52.23 PM.jpeg",
+    "breed": "Unrecognized / Not Cattle",
+    "confidence": 9.9,
+    "top_predictions": []
+  },
+  {
+    "timestamp": "2026-03-15T11:51:02.599706Z",
+    "image_filename": "d30f653f-5b4d-4d81-bae2-0b65b5ab909b.jpg",
+    "breed": "Murrah",
+    "confidence": 47.84,
+    "top_predictions": [
+      {
+        "breed": "Murrah",
+        "confidence": 47.84
+      },
+      {
+        "breed": "Bhadawari",
+        "confidence": 12.27
+      },
+      {
+        "breed": "Tharparkar",
+        "confidence": 5.79
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T11:51:17.766536Z",
+    "image_filename": "1418f37c-1a84-437f-aad4-da3c5ff7c412.jpg",
+    "breed": "Murrah",
+    "confidence": 60.67,
+    "top_predictions": [
+      {
+        "breed": "Murrah",
+        "confidence": 60.67
+      },
+      {
+        "breed": "Banni",
+        "confidence": 12.27
+      },
+      {
+        "breed": "Hariana",
+        "confidence": 3.71
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T11:51:32.409060Z",
+    "image_filename": "Aleem qureshi 03.png",
+    "breed": "Tharparkar",
+    "confidence": 25.01,
+    "top_predictions": [
+      {
+        "breed": "Tharparkar",
+        "confidence": 25.01
+      },
+      {
+        "breed": "Vechur",
+        "confidence": 19.89
+      },
+      {
+        "breed": "Gir",
+        "confidence": 15.81
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T11:52:08.881986Z",
+    "image_filename": "passport images Msk.jpg",
+    "breed": "Kasargod",
+    "confidence": 36.85,
+    "top_predictions": [
+      {
+        "breed": "Kasargod",
+        "confidence": 36.85
+      },
+      {
+        "breed": "Vechur",
+        "confidence": 12.28
+      },
+      {
+        "breed": "Alambadi",
+        "confidence": 7.94
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T12:00:49.727846Z",
+    "image_filename": "WhatsApp Image 2026-03-15 at 2.52.23 PM.jpeg",
+    "breed": "Unrecognized / Not Cattle",
+    "confidence": 9.9,
+    "top_predictions": []
+  },
+  {
+    "timestamp": "2026-03-15T12:01:04.179335Z",
+    "image_filename": "Gemini_Generated_Image_jjyjcnjjyjcnjjyj.png",
+    "breed": "Kangayam",
+    "confidence": 39.31,
+    "top_predictions": [
+      {
+        "breed": "Kangayam",
+        "confidence": 39.31
+      },
+      {
+        "breed": "Kankrej",
+        "confidence": 14.55
+      },
+      {
+        "breed": "Jaffrabadi",
+        "confidence": 11.15
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T12:01:18.274389Z",
+    "image_filename": "Hackstreet Boys Logo Design.png",
+    "breed": "Mehsana",
+    "confidence": 16.59,
+    "top_predictions": [
+      {
+        "breed": "Mehsana",
+        "confidence": 16.59
+      },
+      {
+        "breed": "Malnad_gidda",
+        "confidence": 10.13
+      },
+      {
+        "breed": "Surti",
+        "confidence": 9.14
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T12:01:33.456652Z",
+    "image_filename": "ChatGPT Image Feb 28, 2026, 06_03_32 AM.png",
+    "breed": "Mehsana",
+    "confidence": 15.05,
+    "top_predictions": [
+      {
+        "breed": "Mehsana",
+        "confidence": 15.05
+      },
+      {
+        "breed": "Bargur",
+        "confidence": 11.42
+      },
+      {
+        "breed": "Kasargod",
+        "confidence": 6.94
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T12:01:45.236690Z",
+    "image_filename": "jaff.jpg",
+    "breed": "Jaffrabadi",
+    "confidence": 16.33,
+    "top_predictions": [
+      {
+        "breed": "Jaffrabadi",
+        "confidence": 16.33
+      },
+      {
+        "breed": "Bhadawari",
+        "confidence": 13.77
+      },
+      {
+        "breed": "Nagpuri",
+        "confidence": 11.47
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T12:01:58.405048Z",
+    "image_filename": "Resume_Picture.png",
+    "breed": "Kasargod",
+    "confidence": 17.09,
+    "top_predictions": [
+      {
+        "breed": "Kasargod",
+        "confidence": 17.09
+      },
+      {
+        "breed": "Hallikar",
+        "confidence": 12.99
+      },
+      {
+        "breed": "Mehsana",
+        "confidence": 7.67
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T12:02:12.801303Z",
+    "image_filename": "WhatsApp Image 2025-07-18 at 11.42.19_3b97a47c.jpg",
+    "breed": "Kangayam",
+    "confidence": 35.47,
+    "top_predictions": [
+      {
+        "breed": "Kangayam",
+        "confidence": 35.47
+      },
+      {
+        "breed": "Gir",
+        "confidence": 21.36
+      },
+      {
+        "breed": "Banni",
+        "confidence": 8.51
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-15T13:30:00.175392Z",
+    "image_filename": "gir cow.webp",
+    "breed": "Gir",
+    "confidence": 35.49,
+    "top_predictions": [
+      {
+        "breed": "Gir",
+        "confidence": 35.49
+      },
+      {
+        "breed": "Sahiwal",
+        "confidence": 33.89
+      },
+      {
+        "breed": "Red_Sindhi",
+        "confidence": 21.47
+      }
+    ]
+  }
+]

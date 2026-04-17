@@ -1,0 +1,371 @@
+{
+  "Alambadi": {
+    "origin": "Tamil Nadu, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "Brown",
+    "characteristics": "Compact body, strong legs, well‑shaped head",
+    "primary_use": "Draught and milk",
+    "adaptability": "Good heat tolerance, suited for dry regions",
+    "image": "https://via.placeholder.com/360x240.png?text=Alambadi"
+  },
+  "Amritmahal": {
+    "origin": "Karnataka, India",
+    "milk_yield": "6-8 liters per day",
+    "color": "Greyish white",
+    "characteristics": "Well built, strong bones, prominent hump",
+    "primary_use": "Draught and milk",
+    "adaptability": "Tolerates heat and sparse grazing",
+    "image": "https://via.placeholder.com/360x240.png?text=Amritmahal"
+  },
+  "Ayrshire": {
+    "origin": "Scotland",
+    "milk_yield": "10-12 liters per day",
+    "color": "Red and white",
+    "characteristics": "Medium sized, vigorous, good udder development",
+    "primary_use": "Milk production",
+    "adaptability": "Good for temperate climates with moderate forage",
+    "image": "https://via.placeholder.com/360x240.png?text=Ayrshire"
+  },
+  "Banni": {
+    "origin": "Gujarat, India",
+    "milk_yield": "8-10 liters per day",
+    "color": "Greyish or brown",
+    "characteristics": "Long legs, humped back, hard hooves",
+    "primary_use": "Milk and draught",
+    "adaptability": "Excellent heat tolerance, thrives in salt marsh",
+    "image": "https://via.placeholder.com/360x240.png?text=Banni"
+  },
+  "Bargur": {
+    "origin": "Tamil Nadu, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "Dark brown to black",
+    "characteristics": "Muscular body, aggressive temperament, long horns",
+    "primary_use": "Draught",
+    "adaptability": "Hardy in dry, hilly terrain",
+    "image": "https://via.placeholder.com/360x240.png?text=Bargur"
+  },
+  "Bhadawari": {
+    "origin": "Uttar Pradesh, India",
+    "milk_yield": "5-8 liters per day",
+    "color": "Light brown with darker patches",
+    "characteristics": "Drooping ears, long face, sturdy legs",
+    "primary_use": "Milk and draught",
+    "adaptability": "Good resistance to heat and humidity",
+    "image": "https://via.placeholder.com/360x240.png?text=Bhadawari"
+  },
+  "Brown_Swiss": {
+    "origin": "Switzerland",
+    "milk_yield": "10-15 liters per day",
+    "color": "Brown-grey",
+    "characteristics": "Large frame, docile temperament, strong legs",
+    "primary_use": "Milk production",
+    "adaptability": "Good in varied climates, including high altitudes",
+    "image": "https://via.placeholder.com/360x240.png?text=Brown+Swiss"
+  },
+  "Dangi": {
+    "origin": "Maharashtra, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "Light brown to fawn",
+    "characteristics": "Short and compact, strong back",
+    "primary_use": "Draught",
+    "adaptability": "Hardy in rocky, dry areas",
+    "image": "https://via.placeholder.com/360x240.png?text=Dangi"
+  },
+  "Deoni": {
+    "origin": "Maharashtra, India",
+    "milk_yield": "6-8 liters per day",
+    "color": "White with brown patches",
+    "characteristics": "Long face, sturdy body, good endurance",
+    "primary_use": "Milk and draught",
+    "adaptability": "Tolerates heat and sparse grazing",
+    "image": "https://via.placeholder.com/360x240.png?text=Deoni"
+  },
+  "Gir": {
+    "origin": "Gujarat, India",
+    "milk_yield": "8-12 liters per day",
+    "color": "Red with white patches",
+    "characteristics": "Long drooping ears, curved horns",
+    "primary_use": "Milk production",
+    "adaptability": "High heat tolerance",
+    "image": "https://via.placeholder.com/360x240.png?text=Gir"
+  },
+  "Guernsey": {
+    "origin": "Guernsey, Channel Islands",
+    "milk_yield": "10-12 liters per day",
+    "color": "Red and white",
+    "characteristics": "Medium size, gentle nature",
+    "primary_use": "Milk production",
+    "adaptability": "Good in temperate climates",
+    "image": "https://via.placeholder.com/360x240.png?text=Guernsey"
+  },
+  "Hallikar": {
+    "origin": "Karnataka, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "Grey, white or brown",
+    "characteristics": "Long horns, strong legs, well muscled",
+    "primary_use": "Draught",
+    "adaptability": "Highly tolerant to heat and drought",
+    "image": "https://via.placeholder.com/360x240.png?text=Hallikar"
+  },
+  "Hariana": {
+    "origin": "Haryana, India",
+    "milk_yield": "8-10 liters per day",
+    "color": "White or grey",
+    "characteristics": "Well-built, docile temperament",
+    "primary_use": "Milk and draught",
+    "adaptability": "Good in hot and humid conditions",
+    "image": "https://via.placeholder.com/360x240.png?text=Hariana"
+  },
+  "Holstein_Friesian": {
+    "origin": "Netherlands",
+    "milk_yield": "15-20 liters per day",
+    "color": "Black and white",
+    "characteristics": "Large frame, high milk yield, active",
+    "primary_use": "Milk production",
+    "adaptability": "Performs well in intensive dairy systems",
+    "image": "https://via.placeholder.com/360x240.png?text=Holstein+Friesian"
+  },
+  "Jaffrabadi": {
+    "origin": "Gujarat, India",
+    "milk_yield": "6-8 liters per day",
+    "color": "Greyish",
+    "characteristics": "Gentle temperament, curved horns",
+    "primary_use": "Milk and draught",
+    "adaptability": "Good in hot climates",
+    "image": "https://via.placeholder.com/360x240.png?text=Jaffrabadi"
+  },
+  "Jersey": {
+    "origin": "Jersey, Channel Islands",
+    "milk_yield": "10-15 liters per day",
+    "color": "Light brown",
+    "characteristics": "Fine-boned, docile, high butterfat milk",
+    "primary_use": "Milk production",
+    "adaptability": "Good in both temperate and tropical climates",
+    "image": "https://via.placeholder.com/360x240.png?text=Jersey"
+  },
+  "Kangayam": {
+    "origin": "Tamil Nadu, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "Grey",
+    "characteristics": "Short legs, compact body, strong",
+    "primary_use": "Draught",
+    "adaptability": "Excellent heat and drought resistance",
+    "image": "https://via.placeholder.com/360x240.png?text=Kangayam"
+  },
+  "Kankrej": {
+    "origin": "Gujarat/Rajasthan, India",
+    "milk_yield": "8-10 liters per day",
+    "color": "Grey with darker shade",
+    "characteristics": "Large hump, curved horns",
+    "primary_use": "Milk and draught",
+    "adaptability": "Very heat tolerant",
+    "image": "https://via.placeholder.com/360x240.png?text=Kankrej"
+  },
+  "Kasargod": {
+    "origin": "Kerala, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "Brown or fawn",
+    "characteristics": "Small frame, docile, sound hooves",
+    "primary_use": "Milk and draught",
+    "adaptability": "Good in humid tropical climate",
+    "image": "https://via.placeholder.com/360x240.png?text=Kasargod"
+  },
+  "Kenkatha": {
+    "origin": "Chhattisgarh, India",
+    "milk_yield": "3-5 liters per day",
+    "color": "Brown or red",
+    "characteristics": "Hardy, resistant to diseases",
+    "primary_use": "Draught and milk",
+    "adaptability": "Well-suited to hot, dry regions",
+    "image": "https://via.placeholder.com/360x240.png?text=Kenkatha"
+  },
+  "Kherigarh": {
+    "origin": "Uttar Pradesh, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "Grey",
+    "characteristics": "Strong legs, compact body",
+    "primary_use": "Draught",
+    "adaptability": "Tolerates high temperatures",
+    "image": "https://via.placeholder.com/360x240.png?text=Kherigarh"
+  },
+  "Khillari": {
+    "origin": "Maharashtra, India",
+    "milk_yield": "3-5 liters per day",
+    "color": "White to pale brown",
+    "characteristics": "Well-muscled, hardy",
+    "primary_use": "Draught",
+    "adaptability": "Excellent in arid regions",
+    "image": "https://via.placeholder.com/360x240.png?text=Khillari"
+  },
+  "Krishna_Valley": {
+    "origin": "Karnataka, India",
+    "milk_yield": "6-8 liters per day",
+    "color": "Light grey",
+    "characteristics": "Long body, deep barrel",
+    "primary_use": "Draught",
+    "adaptability": "Suitable for humid climates",
+    "image": "https://via.placeholder.com/360x240.png?text=Krishna+Valley"
+  },
+  "Malnad_gidda": {
+    "origin": "Karnataka, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "White or grey",
+    "characteristics": "Compact, small size, agile",
+    "primary_use": "Milk and draught",
+    "adaptability": "High humidity tolerant",
+    "image": "https://via.placeholder.com/360x240.png?text=Malnad+Gidda"
+  },
+  "Mehsana": {
+    "origin": "Gujarat, India",
+    "milk_yield": "8-10 liters per day",
+    "color": "White or grey",
+    "characteristics": "Good udder development, sturdy",
+    "primary_use": "Milk production",
+    "adaptability": "Tolerates heat well",
+    "image": "https://via.placeholder.com/360x240.png?text=Mehsana"
+  },
+  "Murrah": {
+    "origin": "Punjab/Haryana, India",
+    "milk_yield": "10-12 liters per day",
+    "color": "Jet black",
+    "characteristics": "Compact, high milk yield, curved horns",
+    "primary_use": "Milk production",
+    "adaptability": "Good heat tolerance",
+    "image": "https://via.placeholder.com/360x240.png?text=Murrah"
+  },
+  "Nagori": {
+    "origin": "Rajasthan, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "Light brown",
+    "characteristics": "Long legs, lean body",
+    "primary_use": "Draught",
+    "adaptability": "Resistant to drought",
+    "image": "https://via.placeholder.com/360x240.png?text=Nagori"
+  },
+  "Nagpuri": {
+    "origin": "Maharashtra, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "Black or brown",
+    "characteristics": "Medium size, hardy",
+    "primary_use": "Draught",
+    "adaptability": "Good in tropical climate",
+    "image": "https://via.placeholder.com/360x240.png?text=Nagpuri"
+  },
+  "Nili_Ravi": {
+    "origin": "Pakistan",
+    "milk_yield": "10-12 liters per day",
+    "color": "Black with white markings",
+    "characteristics": "Large frame, heavy milk producers",
+    "primary_use": "Milk production",
+    "adaptability": "Handles heat well",
+    "image": "https://via.placeholder.com/360x240.png?text=Nili+Ravi"
+  },
+  "Nimari": {
+    "origin": "Madhya Pradesh, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "Brown",
+    "characteristics": "Short and sturdy",
+    "primary_use": "Draught",
+    "adaptability": "Good in dry areas",
+    "image": "https://via.placeholder.com/360x240.png?text=Nimari"
+  },
+  "Ongole": {
+    "origin": "Andhra Pradesh, India",
+    "milk_yield": "6-8 liters per day",
+    "color": "White with black spots",
+    "characteristics": "Large hump, big frame",
+    "primary_use": "Draught and meat",
+    "adaptability": "Highly heat tolerant",
+    "image": "https://via.placeholder.com/360x240.png?text=Ongole"
+  },
+  "Pulikulam": {
+    "origin": "Tamil Nadu, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "Grey",
+    "characteristics": "Compact body, resilient",
+    "primary_use": "Draught",
+    "adaptability": "Tolerates high temperature",
+    "image": "https://via.placeholder.com/360x240.png?text=Pulikulam"
+  },
+  "Rathi": {
+    "origin": "Rajasthan, India",
+    "milk_yield": "6-8 liters per day",
+    "color": "White with black patches",
+    "characteristics": "Strong legs, well built",
+    "primary_use": "Milk and draught",
+    "adaptability": "Adapted to arid environments",
+    "image": "https://via.placeholder.com/360x240.png?text=Rathi"
+  },
+  "Red_Dane": {
+    "origin": "Denmark",
+    "milk_yield": "12-15 liters per day",
+    "color": "Red",
+    "characteristics": "Large frame, calm temperament",
+    "primary_use": "Milk production",
+    "adaptability": "Performs well in temperate climates",
+    "image": "https://via.placeholder.com/360x240.png?text=Red+Dane"
+  },
+  "Red_Sindhi": {
+    "origin": "Sindh, Pakistan",
+    "milk_yield": "8-10 liters per day",
+    "color": "Red",
+    "characteristics": "Long drooping ears, graceful",
+    "primary_use": "Milk production",
+    "adaptability": "High heat resistance",
+    "image": "https://via.placeholder.com/360x240.png?text=Red+Sindhi"
+  },
+  "Sahiwal": {
+    "origin": "Punjab, Pakistan",
+    "milk_yield": "10-12 liters per day",
+    "color": "Red to reddish brown",
+    "characteristics": "Short horns, well muscled",
+    "primary_use": "Milk production",
+    "adaptability": "Excellent heat tolerance",
+    "image": "https://via.placeholder.com/360x240.png?text=Sahiwal"
+  },
+  "Surti": {
+    "origin": "Gujarat, India",
+    "milk_yield": "6-8 liters per day",
+    "color": "Dark grey",
+    "characteristics": "Small to medium frame, sleek",
+    "primary_use": "Milk production",
+    "adaptability": "Good for warm humid climates",
+    "image": "https://via.placeholder.com/360x240.png?text=Surti"
+  },
+  "Tharparkar": {
+    "origin": "Thar Desert, India/Pakistan",
+    "milk_yield": "6-8 liters per day",
+    "color": "White",
+    "characteristics": "Long horns, drought-tolerant",
+    "primary_use": "Milk production",
+    "adaptability": "Excellent drought tolerance",
+    "image": "https://via.placeholder.com/360x240.png?text=Tharparkar"
+  },
+  "Toda": {
+    "origin": "Nilgiri Hills, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "White with brownish patches",
+    "characteristics": "Small size, distinctive horns",
+    "primary_use": "Cultural and ceremonial",
+    "adaptability": "Well-suited for hilly terrain",
+    "image": "https://via.placeholder.com/360x240.png?text=Toda"
+  },
+  "Umblachery": {
+    "origin": "Tamil Nadu, India",
+    "milk_yield": "4-6 liters per day",
+    "color": "Grey",
+    "characteristics": "Strong, compact body",
+    "primary_use": "Draught",
+    "adaptability": "Hardy in coastal and humid climates",
+    "image": "https://via.placeholder.com/360x240.png?text=Umblachery"
+  },
+  "Vechur": {
+    "origin": "Kerala, India",
+    "milk_yield": "3-5 liters per day",
+    "color": "Light brown",
+    "characteristics": "Smallest cattle breed, gentle",
+    "primary_use": "Milk production",
+    "adaptability": "Handles heat and humidity well",
+    "image": "https://via.placeholder.com/360x240.png?text=Vechur"
+  }
+}
